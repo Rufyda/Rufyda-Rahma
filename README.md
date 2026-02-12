@@ -1,5 +1,6 @@
 # Hi iam  Rufyda Rahma
-![Image](https://github.com/user-attachments/assets/73189754-da99-49b4-b53b-27b7a15664b2)
+
+<img width="1584" height="396" alt="Image" src="https://github.com/user-attachments/assets/1e665fe9-7871-41bb-bb45-a9f0f1dd2e7e" />
 
 
 I'm a **Data Analyst** passionate about transforming data into actionable insights and building impactful analytical solutions.  
