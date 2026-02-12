@@ -18,8 +18,12 @@ I enjoy working with modern data platforms, business intelligence tools, and AI-
 - **PL-300**: Microsoft Power BI Data Analyst  
 - **DP-600**: Implementing Analytics Solutions Using Microsoft Fabric  
 - **DP-700**: Data Engineering on Microsoft Azure  
-- **AI-900**: Microsoft Azure AI Fundamentals  
-- **Microsoft Innovative Educator (MIE)**  
+- **AI-900**: Microsoft Azure AI Fundamentals
+- **DP-900**: Microsoft Azure Data Fundamentals
+- **Microsoft Innovative Educator (MIE)**
+- **Microsoft Super User (FY 25-26)** 
+
+
 
 ---
 
